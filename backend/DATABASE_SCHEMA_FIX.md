@@ -17,12 +17,6 @@ This happens because the database schema is out of sync with the JPA entity defi
 Run the SQL script to add the missing column:
 
 ```bash
-# Connect to your PostgreSQL database and run:
-psql -h ep-wandering-wildflower-a1exphgy-pooler.ap-southeast-1.aws.neon.tech \
-     -U neondb_owner \
-     -d neondb \
-     -f backend/fix_driver_locations_schema.sql
-```
 
 Or execute directly in your database client:
 
